@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-24T16:14:20.447475+00:00",
+  "title": "Design System: Cazador Ciber",
+  "extensions": {
+    "colorMeta": {
+      "blue": {"role": "primary", "displayName": "Azul de acción"},
+      "paper": {"role": "neutral", "displayName": "Papel"},
+      "ground": {"role": "neutral", "displayName": "Fondo gris azulado"}
+    },
+    "shadows": [
+      {"name": "toast", "value": "0 4px 20px #152e4626", "purpose": "Única sombra declarada: aviso flotante."}
+    ],
+    "motion": [
+      {"name": "busy-pulse", "value": "pulse 1.3s ease-in-out infinite", "purpose": "Solo el punto de búsqueda; 50% { opacity: .3 }."},
+      {"name": "reduced-motion", "value": "@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}", "purpose": "Regla exacta del panel."},
+      {"name": "toast-timeout", "value": "4500ms", "purpose": "Temporizador JavaScript de ocultación; no es una transición CSS."}
+    ],
+    "breakpoints": [
+      {"name": "compact", "value": "1000px", "query": "(max-width:1000px)", "purpose": "Lateral de 200px, filas y cabecera apiladas."},
+      {"name": "mobile", "value": "650px", "query": "(max-width:650px)", "purpose": "Filtros arriba, controles reordenados y fuentes en dos columnas."}
+    ],
+    "focus": {"outline": "3px solid #e9a027", "outlineOffset": "3px", "elements": ["button", "a", "input", "select", "summary"]},
+    "toast": {"position": "fixed", "bottom": "22px", "right": "22px", "maxWidth": "360px", "zIndex": 8, "mobile": {"left": "16px", "right": "16px", "bottom": "16px"}},
+    "provenance": {
+      "source": "cazador/panel.html",
+      "context": ["docs/PRODUCT.md", "docs/panel.md"],
+      "method": "Extracción del CSS y textos existentes; sin motor Impeccable, comp, assets externos ni rampas inventadas.",
+      "approval": "No se declara aprobación visual.",
+      "preview": "HTML/CSS estático sin API ni eventos JS. Variables originales con fallback literal para shadow DOM independiente. Los estados aria no cambian solos."
+    }
+  },
+  "components": [
+    {
+      "name": "Buscar ofertas",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal implementada; texto original, sin resultados de ejemplo.",
+      "html": "<button class=\"ds-button ds-primary\" type=\"button\">Buscar ofertas</button>",
+      "css": ".ds-button{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;cursor:pointer;border:1px solid #b7c6d3;border-radius:7px;padding:9px 13px;background:white;color:var(--ink,#172b40);font-weight:600;text-decoration:none;line-height:1.3}.ds-button:hover{background:var(--pale,#e8f0f9);border-color:#8da9c2}.ds-button.ds-primary{color:white;background:var(--blue,#164f90);border-color:var(--blue,#164f90)}.ds-button.ds-primary:hover{background:#103f74}.ds-button:disabled{opacity:.58;cursor:wait}.ds-button:focus-visible{outline:3px solid #e9a027;outline-offset:3px}"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Botón blanco utilizado en paginación.",
+      "html": "<button class=\"ds-button\" type=\"button\">Anterior</button>",
+      "css": ".ds-button{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;cursor:pointer;border:1px solid #b7c6d3;border-radius:7px;padding:9px 13px;background:white;color:var(--ink,#172b40);font-weight:600;text-decoration:none;line-height:1.3}.ds-button:hover{background:var(--pale,#e8f0f9);border-color:#8da9c2}.ds-button:disabled{opacity:.58;cursor:wait}.ds-button:focus-visible{outline:3px solid #e9a027;outline-offset:3px}"
+    },
+    {
+      "name": "Búsqueda de texto",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Campo de búsqueda con placeholder y foco originales.",
+      "html": "<input class=\"ds-search\" type=\"search\" aria-label=\"Buscar por puesto, empresa o ubicación\" placeholder=\"Puesto, empresa, ubicación o tecnología…\" autocomplete=\"off\">",
+      "css": ".ds-search{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;border:1px solid #b7c6d3;border-radius:7px;padding:10px;background:white;color:var(--ink,#172b40);width:100%;min-width:0;caret-color:var(--blue,#164f90)}.ds-search::placeholder{color:#627487}.ds-search:focus-visible{outline:3px solid #e9a027;outline-offset:3px}"
+    },
+    {
+      "name": "Pestañas de seguimiento",
+      "kind": "nav",
+      "refersTo": "tab-selected",
+      "description": "Selección representada por aria-selected y borde inferior.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Seguimiento\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Todas</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Guardadas</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Postuladas</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Descartadas</button></div>",
+      "css": ".ds-tabs{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;display:flex;border-bottom:1px solid var(--line,#d3dee6);gap:20px;margin-bottom:16px;flex-wrap:wrap}.ds-tab{font-family:inherit;font-weight:600;line-height:1.3;cursor:pointer;border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 0;color:var(--muted,#536678);background:transparent;font-size:14px}.ds-tab[aria-selected=true]{border-bottom-color:var(--blue,#164f90);color:var(--blue,#164f90)}.ds-tab:hover{background:transparent;border-color:#8da9c2}.ds-tab[aria-selected=true]:hover{border-bottom-color:var(--blue,#164f90)}.ds-tab:focus-visible{outline:3px solid #e9a027;outline-offset:3px}@media(max-width:650px){.ds-tabs{gap:16px}}"
+    },
+    {
+      "name": "Etiqueta de entrada",
+      "kind": "chip",
+      "refersTo": "badge-entry",
+      "description": "Etiqueta no interactiva para nivel Prácticas o Junior.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-entry\">Prácticas</span></div>",
+      "css": ".ds-badges{font-family:\"Segoe UI\",system-ui,sans-serif;display:flex;gap:7px;flex-wrap:wrap;font-size:12px;align-items:center}.ds-badge{padding:3px 7px;border-radius:4px;background:#e8edf1;color:#3e5468}.ds-badge.ds-entry{background:#e6f3ec;color:#246046}"
+    },
+    {
+      "name": "Fila de oferta",
+      "kind": "custom",
+      "refersTo": "job-row",
+      "description": "Estructura plana; usa textos de ausencia de datos existentes, no una oferta ficticia.",
+      "html": "<article class=\"ds-job\"><div><h2 class=\"ds-job-title\"><a>Oferta sin título</a></h2><p class=\"ds-company\">Empresa no indicada</p></div><div class=\"ds-tools\"><button class=\"ds-tool\" type=\"button\" aria-pressed=\"false\">Guardar</button></div><details class=\"ds-details\"><summary class=\"ds-summary\">Ver información</summary><div class=\"ds-detail-body\"><p>Remuneración: No indicada por la fuente</p></div></details></article>",
+      "css": ".ds-job{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;color:var(--ink,#172b40);padding:20px 0;border-bottom:1px solid var(--line,#d3dee6);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}.ds-job-title{font-size:17px;letter-spacing:-.015em;line-height:1.45;margin:0 0 5px}.ds-job-title a{color:var(--ink,#172b40);text-decoration:none;text-underline-offset:3px}.ds-job-title a:hover{text-decoration:underline;color:var(--blue,#164f90)}.ds-company{color:var(--muted,#536678);font-size:14px;line-height:1.6;margin:0 0 10px}.ds-job .ds-tools{display:flex;align-items:flex-start;gap:6px}.ds-tool{font-family:inherit;border:1px solid #b7c6d3;border-radius:7px;background:white;color:var(--ink,#172b40);font-weight:600;text-decoration:none;line-height:1.3;cursor:pointer;padding:7px 9px;font-size:12px;white-space:nowrap}.ds-tool:hover{background:var(--pale,#e8f0f9);border-color:#8da9c2}.ds-tool[aria-pressed=true]{color:var(--blue,#164f90);background:var(--pale,#e8f0f9)}.ds-job .ds-details{grid-column:1/-1;font-size:13px;color:var(--muted,#536678)}.ds-summary{cursor:pointer;color:var(--blue,#164f90);width:fit-content;line-height:1.5}.ds-detail-body{max-width:78ch;line-height:1.7;padding-top:10px}.ds-detail-body p{line-height:1.6;margin:0 0 8px;white-space:pre-wrap;overflow-wrap:anywhere}.ds-tool:focus-visible,.ds-job-title a:focus-visible,.ds-summary:focus-visible{outline:3px solid #e9a027;outline-offset:3px}@media(max-width:1000px){.ds-job{grid-template-columns:1fr}.ds-job .ds-tools{grid-row:2}.ds-job .ds-details{grid-row:3}}@media(max-width:650px){.ds-job .ds-tools{flex-wrap:wrap}}"
+    },
+    {
+      "name": "Estado de búsqueda",
+      "kind": "custom",
+      "refersTo": "status",
+      "description": "Estado inicial sin datos; variantes busy/error copiadas del código.",
+      "html": "<div class=\"ds-status\" role=\"status\"><span class=\"ds-dot\"></span><span>Listo para buscar.</span></div>",
+      "css": ".ds-status{font-family:\"Segoe UI\",system-ui,sans-serif;border:1px solid var(--line,#d3dee6);padding:12px 15px;border-radius:var(--radius,9px);display:flex;gap:10px;align-items:center;background:var(--paper,#fff);font-size:14px;margin-bottom:20px;color:var(--muted,#536678)}.ds-dot{width:8px;height:8px;background:var(--green,#246548);border-radius:50%;flex-shrink:0}.ds-status.ds-busy{background:var(--pale,#e8f0f9);color:#17446c}.ds-busy .ds-dot{animation:pulse 1.3s ease-in-out infinite;background:var(--blue,#164f90)}.ds-status.ds-error{color:var(--red,#a32c35);background:#fff2f1}.ds-error .ds-dot{background:var(--red,#a32c35)}@keyframes pulse{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.ds-status,.ds-dot{animation:none!important;scroll-behavior:auto!important}}"
+    },
+    {
+      "name": "Estado vacío inicial",
+      "kind": "custom",
+      "refersTo": "empty",
+      "description": "Mensaje real antes de buscar; no simula ofertas recogidas.",
+      "html": "<div class=\"ds-empty\"><h2>Tu búsqueda empieza aquí</h2><p>Pulsa «Buscar ofertas» para consultar los portales. No necesitas crear una cuenta en esta aplicación.</p></div>",
+      "css": ".ds-empty{font-family:\"Segoe UI\",system-ui,sans-serif;font-size:15px;padding:52px 20px;text-align:center;color:var(--muted,#536678)}.ds-empty h2{font-size:20px;color:var(--ink,#172b40);margin:0 0 10px}.ds-empty p{line-height:1.6;max-width:54ch;margin:auto}"
+    }
+  ],
+  "narrative": {
+    "overview": "Interfaz clara y compacta en español, con papel blanco sobre fondo gris azulado. Este documento registra el código existente; no declara aprobación visual ni una identidad nueva. Fuente: `@cazador/panel.html`; contexto: `@docs/PRODUCT.md` y `@docs/panel.md`.",
+    "dos": [
+      "Do mantener la tipografía del sistema, los bordes discretos y el foco visible implementado.",
+      "Do conservar etiquetas textuales junto con los colores de estado."
+    ],
+    "donts": [
+      "Don't introducir recursos remotos ni convertir las filas planas en tarjetas anidadas.",
+      "Don't presentar los ejemplos de componentes como ofertas verificadas ni como aprobación del diseño."
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+ "version": 1,
+ "temas": {
+  "ciberseguridad": {
+   "nombre": "Seguridad de la información / ciberseguridad / ISO 27001",
+   "alias": [
+    "seguridad de la informacion",
+    "seguridad informatica",
+    "ciberseguridad",
+    "iso 27001",
+    "iso/iec 27001",
+    "iso 27032",
+    "seguridad en tecnologia",
+    "seguridad digital"
+   ],
+   "habilidades": [
+    "iso27001",
+    "grc"
+   ]
+  },
+  "redes": {
+   "nombre": "Redes informáticas",
+   "alias": [
+    "redes informaticas",
+    "diseno de redes",
+    "redes y telecomunicaciones",
+    "ccna",
+    "cisco",
+    "networking",
+    "redes"
+   ],
+   "habilidades": [
+    "redes"
+   ]
+  },
+  "ofimatica_soporte": {
+   "nombre": "Soporte técnico y ofimática",
+   "alias": [
+    "soporte",
+    "mantenimiento de computadoras",
+    "equipos informaticos",
+    "ofimatica",
+    "excel",
+    "mesa de ayuda",
+    "help desk"
+   ],
+   "habilidades": []
+  },
+  "cloud": {
+   "nombre": "Nube (Azure, AWS, cloud computing)",
+   "alias": [
+    "cloud computing",
+    "azure",
+    "aws",
+    "computacion en la nube"
+   ],
+   "habilidades": [
+    "azure",
+    "aws",
+    "nube"
+   ]
+  },
+  "bases_datos": {
+   "nombre": "Bases de datos / SQL",
+   "alias": [
+    "base de datos",
+    "bases de datos",
+    "sql server",
+    "sql",
+    "oracle",
+    "administracion de base"
+   ],
+   "habilidades": [
+    "sql"
+   ]
+  },
+  "analisis_datos": {
+   "nombre": "Análisis de datos / Power BI / Excel avanzado",
+   "alias": [
+    "power bi",
+    "analisis de datos",
+    "gestion de datos",
+    "excel avanzado",
+    "excel empresarial",
+    "business intelligence"
+   ],
+   "habilidades": []
+  },
+  "python": {
+   "nombre": "Python",
+   "alias": [
+    "python"
+   ],
+   "habilidades": [
+    "python"
+   ]
+  },
+  "ia_ml": {
+   "nombre": "Inteligencia artificial / Machine Learning",
+   "alias": [
+    "inteligencia artificial",
+    "machine learning",
+    "ia generativa"
+   ],
+   "habilidades": []
+  },
+  "desarrollo_web": {
+   "nombre": "Desarrollo web (Angular, PHP, JavaScript, servicios web)",
+   "alias": [
+    "angular",
+    "php",
+    "javascript",
+    "desarrollo web",
+    "servicios web",
+    "desarrollo de aplicaciones",
+    "power builder"
+   ],
+   "habilidades": []
+  },
+  "java": {
+   "nombre": "Java",
+   "alias": [
+    "java"
+   ],
+   "habilidades": []
+  },
+  "gestion_proyectos": {
+   "nombre": "Gestión de proyectos / metodologías ágiles",
+   "alias": [
+    "gestion de proyectos",
+    "metodologias agiles",
+    "scrum",
+    "kanban",
+    "pmi",
+    "pmbok"
+   ],
+   "habilidades": []
+  },
+  "itil": {
+   "nombre": "ITIL",
+   "alias": [
+    "itil"
+   ],
+   "habilidades": []
+  },
+  "procesos": {
+   "nombre": "Gestión por procesos / calidad / Bizagi",
+   "alias": [
+    "gestion por procesos",
+    "bizagi",
+    "gestion de la calidad",
+    "modernizacion de la gestion"
+   ],
+   "habilidades": []
+  },
+  "gestion_publica": {
+   "nombre": "Gestión pública / transformación digital",
+   "alias": [
+    "gestion publica",
+    "administracion publica",
+    "transformacion digital",
+    "servicio civil"
+   ],
+   "habilidades": []
+  },
+  "ingles": {
+   "nombre": "Inglés",
+   "alias": [
+    "ingles"
+   ],
+   "habilidades": [
+    "ingles"
+   ]
+  },
+  "devops": {
+   "nombre": "DevOps / contenedores",
+   "alias": [
+    "devops",
+    "docker",
+    "kubernetes"
+   ],
+   "habilidades": [
+    "devsecops"
+   ]
+  },
+  "servidores": {
+   "nombre": "Administración de servidores / Linux / Windows Server",
+   "alias": [
+    "administracion de servidores",
+    "servidores de aplicaciones",
+    "linux",
+    "windows server"
+   ],
+   "habilidades": [
+    "linux",
+    "windows_server"
+   ]
+  }
+ }
+}

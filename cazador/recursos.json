@@ -1,0 +1,970 @@
+{
+  "version": 1,
+  "verificado": "2026-12-14",
+  "recursos": [
+    {
+      "id": "splunk-free",
+      "nombre": "Splunk Free Training",
+      "proveedor": "Splunk",
+      "tipo": "curso",
+      "costo": "gratis",
+      "costo_nota": "Cursos eLearning gratuitos; certificacion aparte",
+      "idioma": "en",
+      "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+      "habilidades": [
+        "siem",
+        "soc"
+      ],
+      "nivel": "inicial",
+      "nota": "Cursos gratuitos de Splunk para aprender busqueda, dashboards y SIEM."
+    },
+    {
+      "id": "letsdefend",
+      "nombre": "LetsDefend",
+      "proveedor": "LetsDefend",
+      "tipo": "laboratorio",
+      "costo": "verificar",
+      "costo_nota": "Cuenta gratis y planes pagos; precio varia, ver pagina",
+      "idioma": "en",
+      "url": "https://letsdefend.io/",
+      "habilidades": [
+        "soc",
+        "siem",
+        "respuesta_incidentes",
+        "edr"
+      ],
+      "nivel": "inicial",
+      "nota": "Plataforma de practica para analista SOC con alertas simuladas y rutas."
+    },
+    {
+      "id": "ms-sc200",
+      "nombre": "Microsoft SC-200 Security Operations Analyst",
+      "proveedor": "Microsoft Learn",
+      "tipo": "certificacion",
+      "costo": "mixto",
+      "costo_nota": "Ruta de estudio gratis; el examen es pago, precio varia",
+      "idioma": "es/en",
+      "url": "https://learn.microsoft.com/es-es/credentials/certifications/security-operations-analyst/",
+      "habilidades": [
+        "siem",
+        "edr",
+        "soc",
+        "azure",
+        "cert_microsoft"
+      ],
+      "nivel": "intermedio",
+      "nota": "Analista de operaciones de seguridad: Microsoft Sentinel y Defender."
+    },
+    {
+      "id": "ms-sc900",
+      "nombre": "Microsoft SC-900 Security, Compliance and Identity",
+      "proveedor": "Microsoft Learn",
+      "tipo": "certificacion",
+      "costo": "mixto",
+      "costo_nota": "Ruta de estudio gratis; el examen es pago, precio varia",
+      "idioma": "es/en",
+      "url": "https://learn.microsoft.com/es-es/credentials/certifications/security-compliance-and-identity-fundamentals/",
+      "habilidades": [
+        "azure",
+        "iam",
+        "grc",
+        "cert_microsoft"
+      ],
+      "nivel": "inicial",
+      "nota": "Fundamentos de seguridad, cumplimiento e identidad en Microsoft."
+    },
+    {
+      "id": "ms-az500",
+      "nombre": "Microsoft AZ-500 Azure Security Engineer",
+      "proveedor": "Microsoft Learn",
+      "tipo": "certificacion",
+      "costo": "mixto",
+      "costo_nota": "Ruta de estudio gratis; el examen es pago, precio varia",
+      "idioma": "es/en",
+      "url": "https://learn.microsoft.com/es-es/credentials/certifications/azure-security-engineer/",
+      "habilidades": [
+        "azure",
+        "nube",
+        "iam",
+        "cert_microsoft"
+      ],
+      "nivel": "intermedio",
+      "nota": "Seguridad en Azure: identidad, redes, datos y operaciones.",
+      "temas": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "htb-academy",
+      "nombre": "Hack The Box Academy",
+      "proveedor": "Hack The Box",
+      "tipo": "curso",
+      "costo": "mixto",
+      "costo_nota": "Parte gratis; el resto con suscripcion; precio varia",
+      "idioma": "en",
+      "url": "https://academy.hackthebox.com/",
+      "habilidades": [
+        "pentesting",
+        "herramientas_ofensivas",
+        "appsec"
+      ],
+      "nivel": "intermedio",
+      "nota": "Modulos teorico-practicos de seguridad ofensiva y defensiva."
+    },
+    {
+      "id": "ine-ejpt",
+      "nombre": "INE eJPT Junior Penetration Tester",
+      "proveedor": "INE Security",
+      "tipo": "certificacion",
+      "costo": "pago",
+      "costo_nota": "Precio varia, ver pagina",
+      "idioma": "en",
+      "url": "https://ine.com/security/certifications/ejpt-certification",
+      "habilidades": [
+        "pentesting",
+        "cert_pentest"
+      ],
+      "nivel": "inicial",
+      "nota": "Certificacion practica de pentesting nivel inicial, examen en laboratorio."
+    },
+    {
+      "id": "portswigger",
+      "nombre": "Web Security Academy",
+      "proveedor": "PortSwigger",
+      "tipo": "laboratorio",
+      "costo": "gratis",
+      "costo_nota": "Gratuita con cuenta",
+      "idioma": "en",
+      "url": "https://portswigger.net/web-security",
+      "habilidades": [
+        "appsec",
+        "pentesting"
+      ],
+      "nivel": "intermedio",
+      "nota": "Material y laboratorios gratuitos de vulnerabilidades web (SQLi, XSS, etc.)."
+    },
+    {
+      "id": "owasp-top10",
+      "nombre": "OWASP Top 10",
+      "proveedor": "OWASP",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Documentacion abierta",
+      "idioma": "en",
+      "url": "https://owasp.org/projects/top-ten",
+      "habilidades": [
+        "appsec"
+      ],
+      "nivel": "inicial",
+      "nota": "Los riesgos mas criticos de seguridad en aplicaciones web."
+    },
+    {
+      "id": "owasp-wstg",
+      "nombre": "OWASP Web Security Testing Guide",
+      "proveedor": "OWASP",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Guia abierta",
+      "idioma": "en",
+      "url": "https://owasp.org/projects/web-security-testing-guide",
+      "habilidades": [
+        "appsec",
+        "pentesting"
+      ],
+      "nivel": "intermedio",
+      "nota": "Metodologia y guia de pruebas de seguridad web."
+    },
+    {
+      "id": "owasp-juice",
+      "nombre": "OWASP Juice Shop",
+      "proveedor": "OWASP",
+      "tipo": "laboratorio",
+      "costo": "gratis",
+      "costo_nota": "Software libre",
+      "idioma": "en",
+      "url": "https://owasp.org/projects/juice-shop",
+      "habilidades": [
+        "appsec",
+        "pentesting"
+      ],
+      "nivel": "inicial",
+      "nota": "Aplicacion web vulnerable a proposito para practicar en local."
+    },
+    {
+      "id": "owasp-lima",
+      "nombre": "OWASP Lima Chapter",
+      "proveedor": "OWASP",
+      "tipo": "practica",
+      "costo": "verificar",
+      "costo_nota": "Eventos de la comunidad; ver pagina",
+      "idioma": "es/en",
+      "url": "https://owasp.org/chapters/lima",
+      "habilidades": [
+        "appsec"
+      ],
+      "nivel": "inicial",
+      "nota": "Capitulo local de OWASP en Lima; revisar eventos vigentes."
+    },
+    {
+      "id": "nessus-essentials",
+      "nombre": "Tenable Nessus Essentials",
+      "proveedor": "Tenable",
+      "tipo": "practica",
+      "costo": "verificar",
+      "costo_nota": "Version Essentials limitada; ver pagina",
+      "idioma": "en",
+      "url": "https://www.tenable.com/products/nessus/nessus-essentials",
+      "habilidades": [
+        "vulnerabilidades"
+      ],
+      "nivel": "inicial",
+      "nota": "Escaner de vulnerabilidades con edicion Essentials para laboratorio."
+    },
+    {
+      "id": "openvas-docs",
+      "nombre": "Greenbone / OpenVAS documentacion",
+      "proveedor": "Greenbone",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Documentacion publica",
+      "idioma": "en",
+      "url": "https://greenbone.github.io/docs/latest/",
+      "habilidades": [
+        "vulnerabilidades"
+      ],
+      "nivel": "intermedio",
+      "nota": "Documentacion del escaner de vulnerabilidades Greenbone (OpenVAS)."
+    },
+    {
+      "id": "isc2-cc",
+      "nombre": "ISC2 Certified in Cybersecurity (CC)",
+      "proveedor": "ISC2",
+      "tipo": "certificacion",
+      "costo": "verificar",
+      "costo_nota": "Ver condiciones vigentes en la pagina",
+      "idioma": "es/en",
+      "url": "https://www.isc2.org/certifications/cc",
+      "habilidades": [
+        "grc",
+        "cert_security_plus"
+      ],
+      "nivel": "inicial",
+      "nota": "Certificacion de entrada de ISC2; confirmar capacitacion/examen gratis vigente.",
+      "temas": [
+        "ciberseguridad"
+      ]
+    },
+    {
+      "id": "nist-csf",
+      "nombre": "NIST Cybersecurity Framework",
+      "proveedor": "NIST",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Documentos publicos",
+      "idioma": "en",
+      "url": "https://www.nist.gov/cyberframework",
+      "habilidades": [
+        "nist_cis",
+        "grc"
+      ],
+      "nivel": "inicial",
+      "nota": "Marco CSF 2.0 y guias de inicio rapido.",
+      "temas": [
+        "ciberseguridad"
+      ]
+    },
+    {
+      "id": "cis-controls",
+      "nombre": "CIS Critical Security Controls",
+      "proveedor": "CIS",
+      "tipo": "practica",
+      "costo": "verificar",
+      "costo_nota": "Puede pedir registro; ver pagina",
+      "idioma": "en",
+      "url": "https://www.cisecurity.org/controls",
+      "habilidades": [
+        "nist_cis",
+        "grc"
+      ],
+      "nivel": "inicial",
+      "nota": "Controles CIS para defensa priorizada."
+    },
+    {
+      "id": "pecb-iso27001",
+      "nombre": "PECB ISO/IEC 27001 Lead Implementer/Auditor",
+      "proveedor": "PECB",
+      "tipo": "certificacion",
+      "costo": "pago",
+      "costo_nota": "Precio varia, ver pagina",
+      "idioma": "en",
+      "url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001",
+      "habilidades": [
+        "iso27001",
+        "cert_iso_lead",
+        "auditoria_ti"
+      ],
+      "nivel": "intermedio",
+      "nota": "Ruta de certificacion Foundation, Lead Implementer y Lead Auditor.",
+      "temas": [
+        "ciberseguridad"
+      ]
+    },
+    {
+      "id": "fortinet-nse",
+      "nombre": "Fortinet Training Institute (NSE)",
+      "proveedor": "Fortinet",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina para cursos gratis y de pago",
+      "idioma": "en",
+      "url": "https://training.fortinet.com/",
+      "habilidades": [
+        "firewall",
+        "redes"
+      ],
+      "nivel": "inicial",
+      "nota": "Cursos y certificaciones NSE de seguridad de red y firewall."
+    },
+    {
+      "id": "palo-alto-edu",
+      "nombre": "Palo Alto Networks Education",
+      "proveedor": "Palo Alto Networks",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "en",
+      "url": "https://www.paloaltonetworks.com/services/education",
+      "habilidades": [
+        "firewall",
+        "redes"
+      ],
+      "nivel": "intermedio",
+      "nota": "Capacitacion oficial en firewalls y seguridad de red."
+    },
+    {
+      "id": "aws-skillbuilder",
+      "nombre": "AWS Skill Builder",
+      "proveedor": "AWS",
+      "tipo": "curso",
+      "costo": "mixto",
+      "costo_nota": "Contenido gratis y suscripcion; ver pagina",
+      "idioma": "es/en",
+      "url": "https://skillbuilder.aws/",
+      "habilidades": [
+        "aws",
+        "nube"
+      ],
+      "nivel": "inicial",
+      "nota": "Cursos digitales de AWS, incluidos de seguridad.",
+      "temas": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "aws-sec-learning",
+      "nombre": "AWS Security Learning",
+      "proveedor": "AWS",
+      "tipo": "ruta",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "en",
+      "url": "https://aws.amazon.com/security/security-learning/",
+      "habilidades": [
+        "aws",
+        "nube"
+      ],
+      "nivel": "inicial",
+      "nota": "Recursos y rutas de aprendizaje de seguridad en AWS."
+    },
+    {
+      "id": "cyberdefenders",
+      "nombre": "CyberDefenders",
+      "proveedor": "CyberDefenders",
+      "tipo": "laboratorio",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "en",
+      "url": "https://cyberdefenders.org/",
+      "habilidades": [
+        "forense",
+        "respuesta_incidentes",
+        "soc"
+      ],
+      "nivel": "intermedio",
+      "nota": "Retos de blue team y forense digital."
+    },
+    {
+      "id": "sans-resources",
+      "nombre": "SANS recursos gratuitos",
+      "proveedor": "SANS Institute",
+      "tipo": "practica",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina; cursos SANS son de pago",
+      "idioma": "en",
+      "url": "https://www.sans.org/security-resources",
+      "habilidades": [
+        "forense",
+        "respuesta_incidentes"
+      ],
+      "nivel": "intermedio",
+      "nota": "Recursos de SANS sobre DFIR y respuesta a incidentes."
+    },
+    {
+      "id": "mitre-attack",
+      "nombre": "MITRE ATT&CK",
+      "proveedor": "MITRE",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Base de conocimiento abierta",
+      "idioma": "en",
+      "url": "https://attack.mitre.org/",
+      "habilidades": [
+        "inteligencia",
+        "soc",
+        "edr"
+      ],
+      "nivel": "inicial",
+      "nota": "Base de tacticas y tecnicas de adversarios."
+    },
+    {
+      "id": "python-tutorial",
+      "nombre": "Tutorial oficial de Python",
+      "proveedor": "Python Software Foundation",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Documentacion oficial",
+      "idioma": "es",
+      "url": "https://docs.python.org/es/3/tutorial/",
+      "habilidades": [
+        "python"
+      ],
+      "nivel": "inicial",
+      "nota": "Tutorial oficial en espanol; base para scripts de automatizacion.",
+      "temas": [
+        "python"
+      ]
+    },
+    {
+      "id": "netacad-linux",
+      "nombre": "Cisco NetAcad: Linux",
+      "proveedor": "Cisco Networking Academy",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Acceso segun programa; ver pagina",
+      "idioma": "es/en",
+      "url": "https://www.netacad.com/courses/linux-unhatched",
+      "habilidades": [
+        "linux"
+      ],
+      "nivel": "inicial",
+      "nota": "Curso introductorio de Linux de NetAcad.",
+      "temas": [
+        "servidores"
+      ]
+    },
+    {
+      "id": "lf-linux",
+      "nombre": "Linux Foundation: Introduction to Linux",
+      "proveedor": "Linux Foundation",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "en",
+      "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+      "habilidades": [
+        "linux"
+      ],
+      "nivel": "inicial",
+      "nota": "Curso introductorio de Linux de la Linux Foundation.",
+      "temas": [
+        "servidores"
+      ]
+    },
+    {
+      "id": "netacad-cyberops",
+      "nombre": "Cisco NetAcad: CyberOps Associate",
+      "proveedor": "Cisco Networking Academy",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Acceso segun programa; ver pagina",
+      "idioma": "es/en",
+      "url": "https://www.netacad.com/courses/cyberops-associate",
+      "habilidades": [
+        "soc",
+        "siem",
+        "respuesta_incidentes",
+        "redes"
+      ],
+      "nivel": "intermedio",
+      "nota": "Analista de ciberoperaciones de Cisco; ruta SOC."
+    },
+    {
+      "id": "netacad-intro-cyber",
+      "nombre": "Cisco NetAcad: Introduction to Cybersecurity",
+      "proveedor": "Cisco Networking Academy",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "es/en",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "habilidades": [
+        "grc",
+        "redes"
+      ],
+      "nivel": "inicial",
+      "nota": "Curso introductorio de ciberseguridad de NetAcad.",
+      "temas": [
+        "ciberseguridad"
+      ]
+    },
+    {
+      "id": "netacad-ccna",
+      "nombre": "Cisco NetAcad: CCNA",
+      "proveedor": "Cisco Networking Academy",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Acceso segun programa; ver pagina",
+      "idioma": "es/en",
+      "url": "https://www.netacad.com/courses/ccna-introduction-networks",
+      "habilidades": [
+        "redes"
+      ],
+      "nivel": "inicial",
+      "nota": "Ruta CCNA de redes.",
+      "temas": [
+        "redes"
+      ]
+    },
+    {
+      "id": "sec-plus",
+      "nombre": "CompTIA Security+",
+      "proveedor": "CompTIA",
+      "tipo": "certificacion",
+      "costo": "pago",
+      "costo_nota": "Precio varia, ver pagina",
+      "idioma": "en",
+      "url": "https://www.comptia.org/en-us/certifications/security/",
+      "habilidades": [
+        "cert_security_plus"
+      ],
+      "nivel": "intermedio",
+      "nota": "Certificacion generalista de seguridad muy pedida en ofertas junior."
+    },
+    {
+      "id": "cryptohack",
+      "nombre": "CryptoHack",
+      "proveedor": "CryptoHack",
+      "tipo": "laboratorio",
+      "costo": "gratis",
+      "costo_nota": "Gratis con cuenta",
+      "idioma": "en",
+      "url": "https://cryptohack.org/",
+      "habilidades": [
+        "criptografia",
+        "python"
+      ],
+      "nivel": "intermedio",
+      "nota": "Retos de criptografia resolubles con Python."
+    },
+    {
+      "id": "owasp-devsecops",
+      "nombre": "OWASP DevSecOps Guideline",
+      "proveedor": "OWASP",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Guia abierta",
+      "idioma": "en",
+      "url": "https://owasp.org/projects/devsecops-guideline",
+      "habilidades": [
+        "devsecops",
+        "appsec"
+      ],
+      "nivel": "intermedio",
+      "nota": "Guia para integrar seguridad en pipelines CI/CD.",
+      "temas": [
+        "devops"
+      ]
+    },
+    {
+      "id": "duolingo",
+      "nombre": "Duolingo (ingles)",
+      "proveedor": "Duolingo",
+      "tipo": "curso",
+      "costo": "mixto",
+      "costo_nota": "Gratis con anuncios; plan pago opcional",
+      "idioma": "es/en",
+      "url": "https://www.duolingo.com/",
+      "habilidades": [
+        "ingles"
+      ],
+      "nivel": "inicial",
+      "nota": "App para practicar ingles a diario.",
+      "temas": [
+        "ingles"
+      ]
+    },
+    {
+      "id": "cambridge-test",
+      "nombre": "Cambridge English: Test your English",
+      "proveedor": "Cambridge English",
+      "tipo": "practica",
+      "costo": "verificar",
+      "costo_nota": "Ver pagina",
+      "idioma": "en",
+      "url": "https://www.cambridgeenglish.org/test-your-english/",
+      "habilidades": [
+        "ingles"
+      ],
+      "nivel": "inicial",
+      "nota": "Prueba de nivel de ingles en linea.",
+      "temas": [
+        "ingles"
+      ]
+    },
+    {
+      "id": "securityonion",
+      "nombre": "Security Onion",
+      "proveedor": "Security Onion Solutions",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Software libre",
+      "idioma": "en",
+      "url": "https://securityonionsolutions.com/software/",
+      "habilidades": [
+        "siem",
+        "soc"
+      ],
+      "nivel": "intermedio",
+      "nota": "Plataforma libre de monitoreo para armar un laboratorio SIEM/IDS."
+    },
+    {
+      "id": "thm-main",
+      "nombre": "TryHackMe",
+      "proveedor": "TryHackMe",
+      "tipo": "laboratorio",
+      "costo": "mixto",
+      "costo_nota": "Parte gratis; suscripcion; precio varia",
+      "idioma": "en",
+      "url": "https://tryhackme.com/",
+      "habilidades": [
+        "pentesting",
+        "soc"
+      ],
+      "nivel": "inicial",
+      "nota": "Plataforma de laboratorios guiados de ciberseguridad."
+    },
+    {
+      "id": "capacita-t-ciber",
+      "nombre": "Ruta Analista Junior en Ciberseguridad (CAPACÍTA-T)",
+      "proveedor": "MTPE · Cisco",
+      "tipo": "ruta",
+      "costo": "gratis",
+      "costo_nota": "Las preguntas frecuentes de CAPACÍTA-T indican que los cursos son totalmente gratuitos; certifica Cisco, 120 h, 6 cursos",
+      "idioma": "es",
+      "url": "https://capacitacionlaboral.trabajo.gob.pe/rutas/analista-junior-en-ciberseguridad/",
+      "habilidades": [
+        "redes",
+        "grc",
+        "edr",
+        "soc"
+      ],
+      "nivel": "inicial",
+      "nota": "Redes, ciberseguridad, amenazas, seguridad de terminales y defensa de la red; certificado con código QR al aprobar.",
+      "temas": [
+        "ciberseguridad",
+        "redes"
+      ]
+    },
+    {
+      "id": "capacita-t-huawei",
+      "nombre": "Ruta Conectividad Inteligente: Redes y Big Data (CAPACÍTA-T)",
+      "proveedor": "MTPE · Huawei del Perú",
+      "tipo": "ruta",
+      "costo": "gratis",
+      "costo_nota": "Cursos de CAPACÍTA-T gratuitos según sus preguntas frecuentes; 89 h, 4 cursos",
+      "idioma": "es",
+      "url": "https://capacitacionlaboral.trabajo.gob.pe/rutas/conectividad-inteligente-redes-y-big-data/",
+      "habilidades": [
+        "redes"
+      ],
+      "nivel": "inicial",
+      "nota": "Ruta de redes y datos certificada por Huawei del Perú.",
+      "temas": [
+        "redes"
+      ]
+    },
+    {
+      "id": "capacita-t-web",
+      "nombre": "Ruta Desarrollo de aplicaciones web, nivel básico (CAPACÍTA-T)",
+      "proveedor": "MTPE",
+      "tipo": "ruta",
+      "costo": "gratis",
+      "costo_nota": "Cursos de CAPACÍTA-T gratuitos según sus preguntas frecuentes; 60 h",
+      "idioma": "es",
+      "url": "https://capacitacionlaboral.trabajo.gob.pe/rutas/desarrollo-de-aplicaciones-web-nivel-basico/",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Certificado del Ministerio de Trabajo; sirve como constancia de curso en convocatorias públicas.",
+      "temas": [
+        "desarrollo_web"
+      ]
+    },
+    {
+      "id": "capacita-t-digital",
+      "nombre": "Ruta Competencias digitales básicas para el empleo (CAPACÍTA-T)",
+      "proveedor": "MTPE",
+      "tipo": "ruta",
+      "costo": "gratis",
+      "costo_nota": "Cursos de CAPACÍTA-T gratuitos según sus preguntas frecuentes; 18 h",
+      "idioma": "es",
+      "url": "https://capacitacionlaboral.trabajo.gob.pe/rutas/competencias-digitales-basicas-para-el-empleo/",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Ofimática y competencias digitales básicas con certificado del MTPE.",
+      "temas": [
+        "ofimatica_soporte"
+      ]
+    },
+    {
+      "id": "enap-mooc",
+      "nombre": "Cursos MOOC de la ENAP - SERVIR",
+      "proveedor": "ENAP · SERVIR",
+      "tipo": "curso",
+      "costo": "gratis",
+      "costo_nota": "La página indica cursos libres, gratuitos y con certificado de participación si se aprueba",
+      "idioma": "es",
+      "url": "https://www.gob.pe/cursosmooc",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Transformación digital, integridad, modernización y gestión pública (16–32 h). Útil para convocatorias CAS que piden cursos de gestión pública.",
+      "temas": [
+        "gestion_publica",
+        "procesos"
+      ]
+    },
+    {
+      "id": "enap-talleres",
+      "nombre": "Cursos y talleres de la ENAP - SERVIR",
+      "proveedor": "ENAP · SERVIR",
+      "tipo": "curso",
+      "costo": "gratis",
+      "costo_nota": "La página lista talleres gratuitos y certificados (p. ej. IA para la Dirección Pública); revisa cada convocatoria",
+      "idioma": "es",
+      "url": "https://www.gob.pe/institucion/enap/tema/cursos-y-talleres-de-la-enap-servir",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Campañas abiertas de la Escuela Nacional de Administración Pública; las fechas cambian.",
+      "temas": [
+        "gestion_publica",
+        "ia_ml"
+      ]
+    },
+    {
+      "id": "becas-romero",
+      "nombre": "Becas Grupo Romero (plataforma LMS)",
+      "proveedor": "Grupo Romero",
+      "tipo": "curso",
+      "costo": "verificar",
+      "costo_nota": "Requiere crear cuenta; no se revisó el catálogo y no se confirma costo",
+      "idioma": "es",
+      "url": "https://lms.becasgruporomero.pe/",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Portal de cursos con inicio de sesión. Revisa dentro del portal qué cursos hay y sus condiciones.",
+      "temas": [
+        "ofimatica_soporte",
+        "analisis_datos"
+      ]
+    },
+    {
+      "id": "sqlbolt",
+      "nombre": "SQLBolt",
+      "proveedor": "SQLBolt",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página",
+      "idioma": "en",
+      "url": "https://sqlbolt.com/",
+      "habilidades": [
+        "sql"
+      ],
+      "nivel": "inicial",
+      "nota": "Lecciones interactivas de SQL.",
+      "temas": [
+        "bases_datos"
+      ]
+    },
+    {
+      "id": "powerbi-learn",
+      "nombre": "Aprendizaje para Power BI",
+      "proveedor": "Microsoft Learn",
+      "tipo": "ruta",
+      "costo": "gratis",
+      "costo_nota": "Contenido abierto sin cuenta al abrir la página; el examen PL-300 aparte",
+      "idioma": "es",
+      "url": "https://learn.microsoft.com/es-es/training/powerplatform/power-bi",
+      "habilidades": [
+        "sql"
+      ],
+      "nivel": "inicial",
+      "nota": "Rutas de Power BI y análisis de datos.",
+      "temas": [
+        "analisis_datos"
+      ]
+    },
+    {
+      "id": "dev-java",
+      "nombre": "Dev.java Learn",
+      "proveedor": "Oracle (dev.java)",
+      "tipo": "curso",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página",
+      "idioma": "en",
+      "url": "https://dev.java/learn/",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Tutoriales oficiales de Java.",
+      "temas": [
+        "desarrollo_web",
+        "java"
+      ]
+    },
+    {
+      "id": "angular-tut",
+      "nombre": "Tutoriales de Angular",
+      "proveedor": "Angular",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página",
+      "idioma": "en",
+      "url": "https://angular.dev/tutorials",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Tutoriales oficiales.",
+      "temas": [
+        "desarrollo_web"
+      ]
+    },
+    {
+      "id": "php-manual",
+      "nombre": "Manual de PHP: conceptos básicos",
+      "proveedor": "PHP",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página",
+      "idioma": "es",
+      "url": "https://www.php.net/manual/es/getting-started.php",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Documentación oficial en español.",
+      "temas": [
+        "desarrollo_web"
+      ]
+    },
+    {
+      "id": "scrum-guide",
+      "nombre": "Guía Scrum",
+      "proveedor": "Scrum.org / Scrum Guides",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página; la certificación aparte es de pago",
+      "idioma": "es/en",
+      "url": "https://scrumguides.org/",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Documento oficial; base para certificaciones Scrum y para convocatorias que piden metodologías ágiles.",
+      "temas": [
+        "gestion_proyectos"
+      ]
+    },
+    {
+      "id": "itil-peoplecert",
+      "nombre": "Certificaciones ITIL",
+      "proveedor": "PeopleCert",
+      "tipo": "certificacion",
+      "costo": "verificar",
+      "costo_nota": "La página no muestra un costo claro: precio varía, ver página",
+      "idioma": "en",
+      "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Examen oficial ITIL 4 Foundation; solo si la convocatoria lo exige.",
+      "temas": [
+        "itil"
+      ]
+    },
+    {
+      "id": "google-mlcc",
+      "nombre": "Machine Learning Crash Course",
+      "proveedor": "Google for Developers",
+      "tipo": "curso",
+      "costo": "gratis",
+      "costo_nota": "Acceso abierto sin cuenta al abrir la página",
+      "idioma": "es",
+      "url": "https://developers.google.com/machine-learning/crash-course?hl=es-419",
+      "habilidades": [
+        "python"
+      ],
+      "nivel": "intermedio",
+      "nota": "Curso introductorio de aprendizaje automático.",
+      "temas": [
+        "ia_ml"
+      ]
+    },
+    {
+      "id": "ms-az900",
+      "nombre": "Microsoft Azure Fundamentals (AZ-900)",
+      "proveedor": "Microsoft Learn",
+      "tipo": "certificacion",
+      "costo": "mixto",
+      "costo_nota": "Ruta de estudio abierta; el examen suele ser de pago, precio varía, ver página",
+      "idioma": "es",
+      "url": "https://learn.microsoft.com/es-es/credentials/certifications/azure-fundamentals/",
+      "habilidades": [
+        "azure",
+        "nube"
+      ],
+      "nivel": "inicial",
+      "nota": "Primer paso en nube; pedido en puestos de infraestructura.",
+      "temas": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "bizagi-modeler",
+      "nombre": "Bizagi Modeler",
+      "proveedor": "Bizagi",
+      "tipo": "practica",
+      "costo": "gratis",
+      "costo_nota": "La página ofrece Bizagi Modeler individual gratis",
+      "idioma": "es",
+      "url": "https://www.bizagi.com/es/plataforma/modeler",
+      "habilidades": [],
+      "nivel": "inicial",
+      "nota": "Herramienta de modelado de procesos; la piden convocatorias de gestión por procesos.",
+      "temas": [
+        "procesos"
+      ]
+    },
+    {
+      "id": "google-it-support",
+      "nombre": "Certificado Profesional de Asistencia informática de Google",
+      "proveedor": "Coursera",
+      "tipo": "certificacion",
+      "costo": "verificar",
+      "costo_nota": "Coursera ofrece inscripción gratuita pero el certificado depende del plan; ver página",
+      "idioma": "es",
+      "url": "https://www.coursera.org/professional-certificates/google-it-support",
+      "habilidades": [
+        "redes",
+        "linux"
+      ],
+      "nivel": "inicial",
+      "nota": "Soporte técnico, redes, sistemas operativos y seguridad básica.",
+      "temas": [
+        "ofimatica_soporte",
+        "redes"
+      ]
+    }
+  ]
+}

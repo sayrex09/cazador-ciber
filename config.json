@@ -1,0 +1,51 @@
+{
+  "perfil": {
+    "profesion": "Ingeniero de Sistemas e Informática",
+    "experiencia_sistemas_anos": 1,
+    "experiencia_ciberseguridad_anos": 0,
+    "prioridad": "Junior",
+    "ciudad": "Lima"
+  },
+  "fuentes_perfil_ti": ["practicas_sunat", "convocatorias", "practicas_publico"],
+  "palabras_perfil_ti": [
+    "ingenieria de sistemas", "ingenieria de sistemas e informatica", "ingenieria de computacion y sistemas",
+    "ingenieria informatica", "ingenieria de software", "ingenieria de tecnologias de la informacion",
+    "ciencias de la computacion", "informatica", "sistemas de informacion", "tecnologias de la informacion"
+  ],
+  "cv": {"rutas": ["data/cv/main.tex", "data/cv/cv.pdf"], "paginas": 2},
+  "puntaje_minimo": 4,
+  "pausa_segundos": 1.5,
+
+  "consultas": {
+    "mef_practicas": [],
+    "practicas_sunat": [],
+    "servir": ["CIBERSEGURIDAD", "SEGURIDAD DE LA INFORMACION", "SEGURIDAD INFORMATICA", "SEGURIDAD DIGITAL"],
+    "computrabajo": ["ciberseguridad", "seguridad-de-la-informacion", "seguridad-informatica", "pentester", "analista-soc", "ethical-hacking"],
+    "bumeran": ["ciberseguridad", "seguridad de la informacion", "seguridad informatica", "pentesting", "SOC"],
+    "linkedin": ["ciberseguridad", "seguridad de la información", "cybersecurity", "SOC analyst", "pentester"],
+    "getonbrd": ["ciberseguridad", "seguridad informatica", "cybersecurity"]
+  },
+  "paginas_por_consulta": 2,
+
+  "palabras_fuertes": [
+    "ciberseguridad", "ciber seguridad", "cybersecurity", "cyber security", "seguridad de la informacion",
+    "seguridad de informacion", "seguridad informatica", "seguridad digital", "seguridad ti", "seguridad de ti",
+    "information security", "infosec", "pentest", "pentester", "pentesting", "ethical hacking", "hacking etico",
+    "red team", "blue team", "purple team", "soc", "siem", "threat", "amenazas", "vulnerabilidades",
+    "vulnerability", "forense digital", "dfir", "incident response", "respuesta a incidentes", "iso 27001",
+    "27001", "ciso", "oficial de seguridad", "appsec", "devsecops", "seguridad de aplicaciones",
+    "cloud security", "seguridad cloud", "seguridad en la nube", "iam", "pam", "grc", "malware", "csirt", "cert"
+  ],
+  "palabras_medias": [
+    "firewall", "fortinet", "palo alto", "checkpoint", "edr", "xdr", "waf", "nist", "pci", "owasp",
+    "seguridad de redes", "seguridad en redes", "riesgo tecnologico", "riesgos de ti", "riesgo de ti",
+    "continuidad del negocio", "auditor de sistemas", "auditoria de sistemas", "auditoria de ti",
+    "proteccion de datos", "datos personales", "cumplimiento", "redes", "infraestructura ti", "telecomunicaciones"
+  ],
+  "palabras_excluidas": [
+    "agente de seguridad", "vigilante", "vigilancia", "seguridad ciudadana", "seguridad y salud", "sst",
+    "seguridad industrial", "seguridad fisica", "seguridad patrimonial", "seguridad alimentaria",
+    "seguridad vial", "seguridad social", "prevencion de riesgos", "resguardo", "sereno", "prevencionista",
+    "seguridad minera", "salud ocupacional", "docente", "profesor"
+  ]
+}

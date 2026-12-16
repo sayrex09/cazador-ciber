@@ -1,0 +1,17 @@
+[project]
+name = "cazador-ciber"
+version = "1.0.0"
+description = "Buscador local de empleos públicos y privados de ciberseguridad para Perú"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.32,<3",
+    "beautifulsoup4>=4.13,<5",
+    "pypdf>=6,<7",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "playwright>=1.50,<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
