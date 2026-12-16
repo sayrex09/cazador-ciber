@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <title>Get on Board API Reference</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="REST API reference for Get on Board, the tech recruitment platform for Latin America. Browse public job and company data or authenticate to manage jobs, applications, and recruitment processes." />
+  <link rel="canonical" href="https://www.getonbrd.com/api-doc.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Get on Board API Reference" />
+  <meta property="og:description" content="REST API reference for Get on Board, the tech recruitment platform for Latin America. Browse public job and company data or authenticate to manage jobs, applications, and recruitment processes." />
+  <meta property="og:url" content="https://www.getonbrd.com/api-doc.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Get on Board" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Get on Board API Reference" />
+  <meta name="twitter:description" content="REST API reference for Get on Board, the tech recruitment platform for Latin America. Browse public job and company data or authenticate to manage jobs, applications, and recruitment processes." />
+</head>
+<body>
+  <div id="app"></div>
+  <!-- integrity: the browser runs this file only if it is byte for byte the one hashed. The URL
+       names the file the package ships: jsDelivr minifies the bare package URL itself, and may
+       again, which would change the bytes. A new version needs a new hash: curl the URL and run it
+       through openssl dgst -sha384 -binary | base64. -->
+  <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference@1.44.25/dist/browser/standalone.js" integrity="sha384-0m6vC5lxvnnxxEF98bUmaJYX2LpDnv2QV9Pzj0p3I+vtJQFfAmVG043YtyecdEdW" crossorigin="anonymous"></script>
+  <script>
+    const OPENAPI_SPEC_VERSION = '2026-11-20-public-api-terms'
+
+    Scalar.createApiReference('#app', {
+      url: `/doc/openapi.yaml?v=${OPENAPI_SPEC_VERSION}`,
+      layout: 'modern',
+      theme: 'default',
+      darkMode: false,
+      defaultOpenAllTags: false,
+      hideTestRequestButton: false,
+      customCss: ':root { --scalar-color-accent: #2563eb; }'
+    })
+  </script>
+</body>
+</html>

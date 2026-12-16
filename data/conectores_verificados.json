@@ -1,0 +1,233 @@
+{
+  "verificado_utc": "2026-11-24T16:15:40.143983+00:00",
+  "paginas_solicitadas": 1,
+  "pausa_segundos": 2,
+  "fuentes": {
+    "servir": {
+      "consulta": "ciberseguridad",
+      "estado": "ok",
+      "obtenidas": 1,
+      "relevantes": 0,
+      "ejemplos": [
+        {
+          "uid": "SERVIR:central-de-compras-publicas-peru-compras-d-leg-1057-determinado-necesidad-transitoria-015-coordinador-a-de-innovacion-y-plataforma",
+          "titulo": "Coordinador/A De Innovación Y Plataforma",
+          "empresa": "Central De Compras Publicas - Peru Compras",
+          "ubicacion": "Lima - San Isidro",
+          "modalidad": "Conv. D.LEG 1057 - DETERMINADO (NECESIDAD TRANSITORIA)-015 · 1 vacante(s)",
+          "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml"
+        }
+      ],
+      "advertencia": "La tarjeta no expone el perfil completo: la consulta NO se usa como evidencia de relevancia.",
+      "segundos": 7.58,
+      "solicitudes": [
+        {
+          "metodo": "GET",
+          "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\servir_verificado_1.txt"
+        },
+        {
+          "metodo": "POST",
+          "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\servir_verificado_2.txt"
+        },
+        {
+          "metodo": "POST",
+          "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\servir_verificado_3.txt"
+        }
+      ]
+    },
+    "computrabajo": {
+      "consulta": "ciberseguridad",
+      "estado": "ok",
+      "obtenidas": 20,
+      "relevantes": 17,
+      "ejemplos": [
+        {
+          "uid": "Computrabajo:1418E8AF6E57967E61373E686DCF3405",
+          "titulo": "Docente en Ciberseguridad y Hacking ético",
+          "empresa": "Universidad de Ciencias y Humanidades",
+          "ubicacion": "Los Olivos, Lima",
+          "modalidad": "",
+          "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docente-en-ciberseguridad-y-hacking-etico-en-los-olivos-1418E8AF6E57967E61373E686DCF3405"
+        },
+        {
+          "uid": "Computrabajo:AB68D4803BB2993061373E686DCF3405",
+          "titulo": "Analista de redes y ciberseguridad",
+          "empresa": "VERDUM PERÚ SAC",
+          "ubicacion": "Callao, Callao",
+          "modalidad": "",
+          "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-redes-y-ciberseguridad-en-callao-AB68D4803BB2993061373E686DCF3405"
+        },
+        {
+          "uid": "Computrabajo:EF39C2FE140645E861373E686DCF3405",
+          "titulo": "Analista de Ciberseguridad /Hibrido/ San Borja",
+          "empresa": "Bluepartner",
+          "ubicacion": "Lima, Lima",
+          "modalidad": "",
+          "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-ciberseguridad  hibrido-san-borja-en-lima-EF39C2FE140645E861373E686DCF3405"
+        }
+      ],
+      "segundos": 4.87,
+      "solicitudes": [
+        {
+          "metodo": "GET",
+          "url": "https://pe.computrabajo.com/trabajo-de-ciberseguridad",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\computrabajo_verificado_1.txt"
+        }
+      ]
+    },
+    "bumeran": {
+      "consulta": "ciberseguridad",
+      "estado": "ok",
+      "obtenidas": 50,
+      "relevantes": 50,
+      "ejemplos": [
+        {
+          "uid": "Bumeran:1118674957",
+          "titulo": "Residente de Ciberseguridad",
+          "empresa": "VERION TECH S.A.C.",
+          "ubicacion": "San Isidro, Lima",
+          "modalidad": "Presencial · Full-time",
+          "url": "https://www.bumeran.com.pe/empleos/residente-de-ciberseguridad-1118674957.html"
+        },
+        {
+          "uid": "Bumeran:1118674260",
+          "titulo": "Analista de Gestion de Riesgos Tecnologicos y Ciberseguridad",
+          "empresa": "VIETTEL PERU SAC",
+          "ubicacion": "San Isidro, Lima",
+          "modalidad": "Presencial · Full-time",
+          "url": "https://www.bumeran.com.pe/empleos/analista-de-gestion-de-riesgos-tecnologicos-y-ciberseguridad-1118674260.html"
+        },
+        {
+          "uid": "Bumeran:1118674114",
+          "titulo": "Analista de Ciberseguridad",
+          "empresa": "EXPERIS PERU",
+          "ubicacion": "Callao, Lima",
+          "modalidad": "Presencial · Full-time",
+          "url": "https://www.bumeran.com.pe/empleos/analista-de-ciberseguridad-1118674114.html"
+        }
+      ],
+      "segundos": 4.99,
+      "solicitudes": [
+        {
+          "metodo": "POST",
+          "url": "https://www.bumeran.com.pe/api/avisos/searchV2?pageSize=50&page=0&sort=RECIENTES",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\bumeran_verificado_1.txt"
+        }
+      ]
+    },
+    "getonbrd": {
+      "consulta": "security",
+      "estado": "ok",
+      "obtenidas": 4,
+      "relevantes": 2,
+      "ejemplos": [
+        {
+          "uid": "GetOnBoard:m365-security-compliance-engineer-msp-fluent-english-datasolved-consulting-group-remote",
+          "titulo": "M365 Security & Compliance Engineer (Msp, Fluent English)",
+          "empresa": "DataSolved Consulting Group",
+          "ubicacion": "Remoto, México, Central America, South America",
+          "modalidad": "Remoto con restricción geográfica",
+          "url": "https://www.getonbrd.com/jobs/m365-security-compliance-engineer-msp-fluent-english-datasolved-consulting-group-remote"
+        },
+        {
+          "uid": "GetOnBoard:full-stack-developer-blueworks-crm-remote",
+          "titulo": "Full-Stack Developer",
+          "empresa": "Blueworks CRM",
+          "ubicacion": "Remoto, Brazil, Chile, El Salvador, Argentina, Peru",
+          "modalidad": "Remoto con restricción geográfica",
+          "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote"
+        },
+        {
+          "uid": "GetOnBoard:aws-infrastructure-engineer-niuro-remote",
+          "titulo": "AWS Infrastructure Engineer",
+          "empresa": "Niuro",
+          "ubicacion": "Remoto, México, Central America, South America",
+          "modalidad": "Remoto con restricción geográfica",
+          "url": "https://www.getonbrd.com/jobs/aws-infrastructure-engineer-niuro-remote"
+        }
+      ],
+      "segundos": 2.82,
+      "solicitudes": [
+        {
+          "metodo": "GET",
+          "url": "https://www.getonbrd.com/api/v0/search/jobs?query=security&per_page=100&page=1&expand%5B%5D=company&expand%5B%5D=location_regions&expand%5B%5D=location_tenants",
+          "http": 200,
+          "respuesta": "data\\diagnostico_conectores\\getonbrd_verificado_1.txt"
+        }
+      ]
+    },
+    "linkedin": {
+      "estado": "desactivado",
+      "obtenidas": null,
+      "solicitudes": [],
+      "mensaje": "No se ejecutó: condiciones de LinkedIn; usar enlace manual o API autorizada."
+    }
+  },
+  "sondeo_servir": {
+    "estado": "ok",
+    "resultados_varian": true,
+    "consultas": {
+      "ciberseguridad": {
+        "primera_pagina": 1,
+        "titulos": [
+          "COORDINADOR/A DE INNOVACIÓN Y PLATAFORMA"
+        ]
+      },
+      "enfermeria": {
+        "primera_pagina": 10,
+        "titulos": [
+          "AUXILIAR DE FORMACIÓN DEL NIÑO II",
+          "ENFERMERA/O",
+          "TÉCNICO EN ENFERMERÍA",
+          "DIRECTOR(A) DE LA DIRECCIÓN DE BIENESTAR UNIVERSITARIO",
+          "TÉCNICO/A EN ENFERMERÍA (RAYOS X)",
+          "TÉCNICO/A EN ENFERMERÍA",
+          "TÉCNICO/A EN ENFERMERÍA",
+          "ESPECIALISTA EN GESTIÓN DE LA CALIDAD EN SALUD",
+          "ESPECIALISTA EN EPIDEMIOLOGÍA HOSPITALARIA",
+          "ENFERMERA/O"
+        ]
+      }
+    },
+    "solicitudes": [
+      {
+        "metodo": "GET",
+        "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+        "http": 200,
+        "respuesta": "data\\diagnostico_conectores\\servir_sondeo_verificado_1.txt"
+      },
+      {
+        "metodo": "POST",
+        "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+        "http": 200,
+        "respuesta": "data\\diagnostico_conectores\\servir_sondeo_verificado_2.txt"
+      },
+      {
+        "metodo": "POST",
+        "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+        "http": 200,
+        "respuesta": "data\\diagnostico_conectores\\servir_sondeo_verificado_3.txt"
+      },
+      {
+        "metodo": "POST",
+        "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+        "http": 200,
+        "respuesta": "data\\diagnostico_conectores\\servir_sondeo_verificado_4.txt"
+      },
+      {
+        "metodo": "POST",
+        "url": "https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/ofertas_laborales.xhtml",
+        "http": 200,
+        "respuesta": "data\\diagnostico_conectores\\servir_sondeo_verificado_5.txt"
+      }
+    ]
+  }
+}

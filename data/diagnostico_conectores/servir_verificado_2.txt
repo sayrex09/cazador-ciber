@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<partial-response><changes><update id="javax.faces.ViewState"><![CDATA[1903001502349779875:2295985735027781149]]></update></changes></partial-response>

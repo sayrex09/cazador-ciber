@@ -2,5 +2,9 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-data/
 .impeccable/review/
+# privado: tu CV y análisis hechos con él
+data/cv/
+data/cv_analisis.*
+data/certificados.*
+data/qa/
